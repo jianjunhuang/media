@@ -156,6 +156,9 @@ import com.google.common.collect.ImmutableList;
         return MimeTypes.VIDEO_WMV3;
       case 0x3247504d: //mpeg2video
         return MimeTypes.VIDEO_MPEG2;
+      case 0x55594648: // HFYU
+      case 0x75796668: // hfyu
+        return "video/x-huffyuv";
       default:
         return null;
     }
